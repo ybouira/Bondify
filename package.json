@@ -1,0 +1,16 @@
+{
+  "name": "bondify",
+  "version": "1.0.0",
+  "description": "DeFi Fixed-Income Protocol with ERC-4626 Yield Vaults",
+  "scripts": {
+    "test": "forge test",
+    "test:gas": "forge test --gas-report",
+    "test:coverage": "forge coverage",
+    "deploy:local": "forge script scripts/deploy.ts:DeployBondify --rpc-url http://localhost:8545 --broadcast",
+    "deploy:sepolia": "forge script scripts/deploy.ts:DeployBondify --rpc-url $SEPOLIA_RPC_URL --broadcast --verify"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
